@@ -15,4 +15,4 @@
 - The code reads secrets named `Google_API` and `Serper_API`; the notebook text says `GOOGLE_API_KEY` and `SERPER_API_KEY`.
 
 ## Files
-`lab10_crewai_agents.ipynb` (original lab plus written answers, diagram and results), `lab10_results.pkl` (dictionary of the written answers and generated articles). API keys are not included; add them in Colab Secrets to rerun.
+`lab10_crewai_agents.ipynb` (original lab plus written answers, diagram and results), `lab10_results.pkl` (dictionary of the written answers and generated articles), `output/` (the four articles the notebook saves, copied from the saved run outputs). API keys are not included; add them in Colab Secrets to rerun.
