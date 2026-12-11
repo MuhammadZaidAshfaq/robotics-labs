@@ -14,5 +14,6 @@ Every notebook is executed with its real outputs saved. Each lab was developed o
 | 7 | CNN layers | - | Not included (no material provided) |
 | 8 | MNIST digit recognition (CNN) | `lab08/` | 98.7% validation accuracy |
 | 9 | Abstractive text summarisation (seq2seq LSTM with attention) | `lab09/` | Partial: data prep and tokenizers only, model not trained |
+| 10 | Agentic AI with CrewAI (two-agent crew) | `lab10/` | Crew ran on Gemini; written answers included; saved outputs need a clean rerun with the search tool |
 
-Per-lab details are in each folder's `report.md` where one exists. Lab 8 needs `train.csv` and `test.csv` (Kaggle Digit Recognizer) in `lab08/data/` to rerun; they are not committed because of size. Lab 9 needs `Reviews.csv` (Kaggle Amazon Fine Food Reviews) in `lab09/data/`; it is not committed (287 MB). Lab 9 is partial: the model still has to be trained on a GPU.
+Per-lab details are in each folder's `report.md` where one exists. Lab 8 needs `train.csv` and `test.csv` (Kaggle Digit Recognizer) in `lab08/data/` to rerun; they are not committed because of size. Lab 9 needs `Reviews.csv` (Kaggle Amazon Fine Food Reviews) in `lab09/data/`; it is not committed (287 MB). Lab 9 is partial: the model still has to be trained on a GPU. Lab 10 needs Gemini and Serper API keys in Colab Secrets to rerun.
